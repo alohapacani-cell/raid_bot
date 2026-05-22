@@ -1,0 +1,13 @@
+{
+  "meta": { "pack": "world_starter" },
+  "bosses": {
+    "201": {
+      "name": "Core",
+      "category": "world",
+      "region": "global",
+      "respawn_hours": 60,
+      "chance": 50,
+      "aliases": ["core", "world core"]
+    }
+  }
+}

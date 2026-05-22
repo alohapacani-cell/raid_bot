@@ -1,0 +1,8 @@
+{
+  "mode": "merge",
+  "description": "Import packs merged into data/bosses.json on /importbosses or scripts/import_bosses.py",
+  "files": [
+    "import/field_bosses.json",
+    "import/world_bosses.json"
+  ]
+}

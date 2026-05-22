@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "format": "raid_bot_bosses"
+  },
+  "bosses": {
+    "15": {
+      "name": "Queen Ant",
+      "category": "field",
+      "region": "global",
+      "respawn_hours": 6.0,
+      "chance": 33,
+      "aliases": [
+        "qa",
+        "queen"
+      ],
+      "enabled": true
+    },
+    "27": {
+      "name": "Orfen",
+      "category": "world",
+      "region": "global",
+      "respawn_hours": 48.0,
+      "chance": 50,
+      "aliases": [
+        "orfen"
+      ],
+      "enabled": true
+    },
+    "30": {
+      "name": "Rahha",
+      "category": "field",
+      "region": "global",
+      "respawn_hours": 24.0,
+      "chance": 40,
+      "aliases": [
+        "rahha"
+      ],
+      "enabled": true
+    },
+    "101": {
+      "name": "Turek Orc Chief",
+      "category": "field",
+      "region": "global",
+      "respawn_hours": 4.0,
+      "chance": 25,
+      "aliases": [
+        "turek",
+        "orc chief"
+      ],
+      "enabled": true
+    },
+    "102": {
+      "name": "Death Lord Hallate",
+      "category": "field",
+      "region": "global",
+      "respawn_hours": 8.0,
+      "chance": 30,
+      "aliases": [
+        "hallate",
+        "dlh"
+      ],
+      "enabled": true
+    },
+    "201": {
+      "name": "Core",
+      "category": "world",
+      "region": "global",
+      "respawn_hours": 60.0,
+      "chance": 50,
+      "aliases": [
+        "core",
+        "world core"
+      ],
+      "enabled": true
+    }
+  }
+}

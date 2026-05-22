@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "pack": "field_starter",
+    "category_default": "field"
+  },
+  "bosses": {
+    "101": {
+      "name": "Turek Orc Chief",
+      "category": "field",
+      "region": "global",
+      "respawn_hours": 4,
+      "chance": 25,
+      "aliases": ["turek", "orc chief"]
+    },
+    "102": {
+      "name": "Death Lord Hallate",
+      "category": "field",
+      "region": "global",
+      "respawn_hours": 8,
+      "chance": 30,
+      "aliases": ["hallate", "dlh"]
+    }
+  }
+}

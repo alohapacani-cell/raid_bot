@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "raid_bot_bosses",
+  "title": "Lineage 2M Raid Bot Boss Database",
+  "description": "Importable boss pack. Flat {id: boss} or wrapped {meta, bosses} are both valid.",
+  "oneOf": [
+    { "$ref": "#/$defs/wrappedDocument" },
+    { "$ref": "#/$defs/flatBossMap" }
+  ],
+  "$defs": {
+    "category": {
+      "type": "string",
+      "enum": ["field", "world", "dungeon", "toi", "event", "epic"]
+    },
+    "bossEntry": {
+      "type": "object",
+      "required": ["name", "respawn_hours", "chance"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "category": { "$ref": "#/$defs/category" },
+        "region": { "type": "string" },
+        "respawn_hours": { "type": "number", "minimum": 0 },
+        "chance": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "aliases": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "enabled": { "type": "boolean" },
+        "notes": { "type": "string" },
+        "level": { "type": "integer" },
+        "zone": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    },
+    "flatBossMap": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/bossEntry" }
+    },
+    "wrappedDocument": {
+      "type": "object",
+      "required": ["bosses"],
+      "properties": {
+        "meta": { "type": "object", "additionalProperties": true },
+        "bosses": { "$ref": "#/$defs/flatBossMap" }
+      },
+      "additionalProperties": false
+    }
+  }
+}
